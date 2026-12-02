@@ -1,0 +1,22 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# dbt build files
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+# DuckDB database (rebuilt from the data)
+*.duckdb
+*.duckdb.wal
+
+# Model fits (large; rebuilt by the scripts)
+outputs/*.nc
+
+# Secrets and editor files
+.env
+.vscode/
+.DS_Store
