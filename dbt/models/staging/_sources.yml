@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: raw
+    description: CSV files written by sim/simulate.py (synthetic data)
+    meta:
+      external_location: "read_csv_auto('../data/raw/{name}.csv', header = true)"
+    tables:
+      - name: markets
+      - name: daily_media_spend
+      - name: daily_kpis
+      - name: daily_promotions
+      - name: geo_test_de_search_daily
+      - name: geo_test_fr_tv_daily

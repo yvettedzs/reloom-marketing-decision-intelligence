@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: stg_markets
+    description: One row per market, with its shipping pool.
+    columns:
+      - name: market
+        data_tests:
+          - unique
+          - not_null
+      - name: pool
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Western Europe", "Central/Nordic/Baltic", "UK-US-AU"]
+
+  - name: stg_media_spend
+    description: Daily media spend by market and channel.
+    columns:
+      - name: date
+        data_tests: [not_null]
+      - name: market
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_markets')
+                field: market
+      - name: channel
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["tv", "online_video", "paid_social", "paid_search", "affiliate"]
+      - name: spend_eur
+        data_tests: [not_null]
+
+  - name: stg_kpis
+    description: Daily sales by market and product category.
+    columns:
+      - name: category
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["fashion", "kids", "home", "electronics"]
+      - name: net_revenue_eur
+        data_tests: [not_null]
+
+  - name: stg_geo_tests
+    description: Daily regional revenue and spend for the two geo tests.
+    columns:
+      - name: test_group
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["treatment", "control"]
