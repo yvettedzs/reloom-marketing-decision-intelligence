@@ -1,0 +1,44 @@
+version: 2
+
+models:
+  - name: mmm_input_market_weekly
+    description: MMM input. One row per market and week, with revenue, spend by channel and promotions.
+    columns:
+      - name: week_start
+        data_tests: [not_null]
+      - name: market
+        data_tests: [not_null]
+      - name: net_revenue_eur
+        data_tests: [not_null, non_negative]
+      - name: spend_tv
+        data_tests: [not_null, non_negative]
+      - name: spend_online_video
+        data_tests: [not_null, non_negative]
+      - name: spend_paid_social
+        data_tests: [not_null, non_negative]
+      - name: spend_paid_search
+        data_tests: [not_null, non_negative]
+      - name: spend_affiliate
+        data_tests: [not_null, non_negative]
+      - name: free_shipping_promo
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+
+  - name: geo_experiment_weekly
+    description: Weekly revenue and spend by region for the two geo tests, labelled by period.
+    columns:
+      - name: period
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["pre", "test", "cooldown"]
+      - name: spend_eur
+        data_tests: [non_negative]
+
+  - name: mmm_input_category_weekly
+    description: Category MMM input. One row per market, category and week.
+    columns:
+      - name: net_revenue_eur
+        data_tests: [not_null, non_negative]
