@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+duckdb
+dbt-duckdb
+pymc-marketing
+nutpie
+arviz
