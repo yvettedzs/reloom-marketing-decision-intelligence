@@ -20,3 +20,4 @@ outputs/*.nc
 .env
 .vscode/
 .DS_Store
+*.nc
