@@ -31,8 +31,8 @@ WEEKS = pd.date_range(START, periods=N_WEEKS, freq="7D")
 US_LAUNCH = pd.Timestamp("2026-01-05")
 
 # --- Frame (spec section 1) ---
-ANNUAL_REVENUE_2026 = 110e6          # net revenue, last 52 weeks [assumption: 1/10 of Vinted]
-ORGANIC_GROWTH = 1.30                # a year [sourced: Vinted +36% 2024, +38% 2025]
+ANNUAL_REVENUE_2026 = 110e6          # net revenue, last 52 weeks [assumption: 1/10 of a large European resale marketplace]
+ORGANIC_GROWTH = 1.30                # a year [sourced: large European resale marketplace +36% 2024, +38% 2025]
 MEDIA_SHARE_OF_REVENUE = 0.15        # [assumption]
 NOISE_SD = 0.025
 
