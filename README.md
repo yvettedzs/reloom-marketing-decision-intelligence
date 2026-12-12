@@ -2,6 +2,8 @@
 
 Reloom is a fictional second-hand marketplace, mainly fashion, operating in seven markets: France, Germany, Italy, Poland, Hungary, the UK and, since January 2026, the US. It earned about €100m in net revenue in the 12 months to November 2026, and is growing by about 30% a year. All data is simulated, so every estimate can be checked against the known truth.
 
+A one-page summary with interactive charts is at [yvettedzs.github.io/reloom-marketing-decision-intelligence](https://yvettedzs.github.io/reloom-marketing-decision-intelligence/).
+
 ## Recommendations
 
 Ranked by the net revenue at stake.
