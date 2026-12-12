@@ -7,3 +7,4 @@ dbt-duckdb
 pymc-marketing
 nutpie
 arviz
+mcp==2.3.0
