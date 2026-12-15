@@ -14,6 +14,15 @@ Ranked by the net revenue at stake.
 
 Online video means paid video ads shown online, such as YouTube and streaming TV ads. Revenue means net revenue (fees), not gross merchandise value.
 
+## How revenue is driven
+
+The diagram shows what drives Reloom's revenue in the simulation, and which parts the model can see. The dashed orange arrows are hidden demand, which raises both paid search and affiliate spend and revenue but is not in the data. That is why the model overstates those two channels. Spillover to other markets in the same pool is also left out.
+
+![What drives Reloom's revenue, and what the model can see](analysis/figures/dag.png)
+
+Orange: hidden, not in the data. Grey: outside the model. Media works on revenue through carryover and diminishing returns (adstock and saturation).
+
+
 ## Evidence
 
 **1. Geo tests measure what the media is worth**
