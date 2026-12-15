@@ -21,3 +21,7 @@ outputs/*.nc
 .vscode/
 .DS_Store
 *.nc
+
+# LinkedIn drafts (private, not part of the project)
+Reloom budget slider.png
+Reloom_carousel.pdf
