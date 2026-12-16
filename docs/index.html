@@ -122,6 +122,8 @@ svg { display: block; }
 #tip { position: fixed; pointer-events: none; background: var(--text); color: var(--bg); font-size: 13px; line-height: 1.4;
   padding: 7px 10px; border-radius: 6px; opacity: 0; transition: opacity .1s; z-index: 10; max-width: 260px; }
 details { margin-top: 12px; }
+.dag { margin: 8px 0 10px; background: #ffffff; border-radius: 12px; padding: 12px; }
+.dag img { display: block; width: 100%; height: auto; max-width: 980px; margin: 0 auto; }
 summary { cursor: pointer; color: var(--text-2); font-size: 14px; }
 @media (max-width: 820px) {
   body { font-size: 16px; }
@@ -138,7 +140,7 @@ summary { cursor: pointer; color: var(--text-2); font-size: 14px; }
 </head>
 <body>
 <nav><div class="wrap"><b>Reloom</b>
-  <a href="#rec">Recommendations</a><a href="#budget">Budget</a><a href="#geo">Geo tests</a>
+  <a href="#rec">Recommendations</a><a href="#drivers" class="opt">Drivers</a><a href="#budget">Budget</a><a href="#geo">Geo tests</a>
   <a href="#trust" class="opt">Trust</a><a href="#check" class="opt">Reality check</a><a href="#how">How it was built</a><a href="#limits" class="opt">Limits</a>
   <a href="https://github.com/yvettedzs/reloom-marketing-decision-intelligence">Code</a></div></nav>
 
@@ -162,6 +164,13 @@ summary { cursor: pointer; color: var(--text-2); font-size: 14px; }
     <li><b>Run the next geo test on paid search in the UK or France.</b>Both spend heavily on search, where the model is least reliable. The test pays off later, by letting search join the next budget shift.</li>
   </ol>
   <p class="small">Online video means paid video ads shown online, such as YouTube and streaming TV ads. Revenue means net revenue (fees), not gross merchandise value.</p>
+</section>
+
+<section id="drivers">
+  <h2>How revenue is driven</h2>
+  <p class="lede">The diagram shows what drives Reloom's revenue in the simulation, and which parts the model can see. The dashed orange arrows are hidden demand, which raises both paid search and affiliate spend and revenue but is not in the data. That is why the model overstates those two channels. Spillover to other markets in the same pool is also left out.</p>
+  <figure class="dag"><img src="dag.png" width="1568" height="770" alt="Diagram: seasonality, organic growth, a free-shipping promo and paid media drive net revenue. Hidden demand, not in the data, raises paid search and affiliate spend and revenue. TV, online video and paid social also spill over to other markets in the same pool."></figure>
+  <p class="small">Orange: hidden, not in the data. Grey: outside the model. Media works on revenue through carryover and diminishing returns (adstock and saturation).</p>
 </section>
 
 <section id="budget">
